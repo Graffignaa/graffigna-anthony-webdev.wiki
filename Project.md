@@ -1,4 +1,13 @@
-API: https://bandcamp.com/developer
+API: Spotify Web
 
-Bandcamp is a website for musicians to share and sell their music, but its user functions could be improved upon.  Currently, Bandcamp allows a user to be an Artist, a Fan, or a Label, but requires multiple accounts if a user wants to be more than one of those.  This project will leverage Bandcamp's API in order to allow users to manage all of Bandcamp's services from a single account.  Three domain objects could be Artists, Labels, and Albums.  Three potential human users could be artists who also run a label, artists who want to organize their music collection and artists they like, and bands with multiple members.  Bands with multiple members could add each member to an Artist, allowing them all to have control over the account, as well as being credited as a part of the band.  An artist who also runs a label could create or claim an Artist page, do the same with a label, and designate that that artist is signed to that label all from one account.  Artists who want to manage their music collection can contain both their artist page and their fan collection from the same account.  
-Human users can follow other users so that they can see their activity, regardless of whether they're a label, an artist, or a fan curating music.  Human users can also be in a band with other users.  Human users can be a member of a band (Artist), a member of a Label, and a fan of a label, artist, or album.  Artists can be makers (need a better word) of albums, and artists can be signed to a label.  
+Spotify has one of the biggest catalogs of music available on the internet.  This website will allow users to read and write reviews of songs and albums.  Domain objects will include songs, albums, users, and reviews.  Three possible human users could be artists, music fans, and music journalists.  
+
+An artist could use this site to promote their music, read constructive criticism on their music, and read about other music in their genre.  A music fan could use this to read a review of an album they want to buy, follow a reviewer whose taste in music they like, or write their own reviews.  A music journalist could use this site to write original reviews, read colleagues reviews, or share reviews from other sources.  
+
+Human users can be fans of other reviewers, and can also be fans of artists.  
+
+Human users can like or dislike reviews, and can like or dislike albums or songs.  
+
+A song can be a part of an album, but can also be a standalone single.  An album can have many songs.  Each album or song can have many reviews, but each review can only be about one album or song.  
+
+
